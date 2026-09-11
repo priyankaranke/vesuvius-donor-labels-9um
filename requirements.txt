@@ -1,0 +1,8 @@
+# Existing accepted native CPU sampler versions (Python 3.11+).
+numpy==2.4.6
+scipy==1.17.1
+Pillow==12.3.0
+numcodecs==0.16.5
+requests==2.34.2
+# Only needed for the optional --tiffs output.
+tifffile>=2025.1.10

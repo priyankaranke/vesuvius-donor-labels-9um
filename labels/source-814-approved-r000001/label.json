@@ -1,0 +1,104 @@
+{
+  "id": "source-814-approved-r000001",
+  "scroll": "PHerc0814",
+  "revision": 4,
+  "shape": [
+    2628,
+    3378
+  ],
+  "ink_pixels": 288657,
+  "background_pixels": 650405,
+  "source_meta": {
+    "id": "source-814-approved-r000001",
+    "kind": "resampled_high_resolution",
+    "shape": [
+      16,
+      2628,
+      3378
+    ],
+    "spacing_um": [
+      9.36,
+      9.36,
+      9.36
+    ],
+    "source_spacing_um": 2.403,
+    "source_shape": [
+      65,
+      10240,
+      13160
+    ],
+    "source_crop_xyxy": [
+      0,
+      0,
+      13160,
+      10240
+    ],
+    "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/814/814_46527_2um_try2/814_46527_2um_try2.zarr/0/",
+    "source_z_centers": [
+      2.2865168539325893,
+      6.181647940074907,
+      10.076779026217231,
+      13.971910112359552,
+      17.867041198501873,
+      21.762172284644194,
+      25.65730337078652,
+      29.55243445692884,
+      33.447565543071164,
+      37.342696629213485,
+      41.237827715355806,
+      45.13295880149813,
+      49.02808988764045,
+      52.92322097378277,
+      56.81835205992509,
+      60.71348314606741
+    ],
+    "xy_source_center_formula": "source_crop_origin_axis + (output_index + 0.5) * target_um / source_um - 0.5",
+    "method": "4x4x4 area mean of original planes 0:64, then linear resampling to 9.36 um; original plane 64 omitted",
+    "alignment_confidence": "high within the released annotation canvas; no cross-scan registration",
+    "native_domain_confidence": "low: downsampled 77 keV CT is not native 113/116 keV CT",
+    "split_group": "PHerc0814",
+    "acquisition_energy_keV": 77,
+    "teachers": [
+      {
+        "id": "ps48",
+        "file": "teacher-ps48.png",
+        "name": "PS48 \u00b7 clearer letters / less background",
+        "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/814/814_46527_2um_try2/preds/ps48_640_640_smooth_0.1_814_46527_2um_try2_ckpt_130000_forward_210326.tif",
+        "valid_file": "ps48-approved-valid.png"
+      },
+      {
+        "id": "canonical",
+        "file": "teacher.png",
+        "name": "Canonical \u00b7 released teacher",
+        "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/814/814_46527_2um_try2/preds/814_46527_2um_try2_canonical_030726_reverse_070326.tif",
+        "valid_file": "canonical-approved-valid.png"
+      }
+    ],
+    "default_teacher": "ps48",
+    "annotation_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/814/814_46527_2um_try2/814_46527_2um_try2_inklabels_v2.tif",
+    "teacher_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/814/814_46527_2um_try2/preds/814_46527_2um_try2_canonical_030726_reverse_070326.tif",
+    "label_alignment_note": "Released labels and teacher exactly match the original surface canvas. The same pixel-center mapping is applied to labels and CT. This confirms array alignment, not the correctness of every drawn letter.",
+    "name": "814 \u00b7 released annotations \u00b7 approved r1",
+    "focus": [
+      316,
+      1365
+    ],
+    "source_counts": {
+      "ink": 194705,
+      "background": 426359,
+      "validation": 169124,
+      "valid": 4583861
+    },
+    "valid_area_cm2": 4.015902286656,
+    "canvas_area_cm2": 7.777440612864,
+    "training_split_policy": "donor",
+    "published_training_pixels": 451940,
+    "review_id": "source-814",
+    "approval_revision": 1,
+    "geometry_approval": "Only saved approved pixels are valid for labeling/training"
+  },
+  "orientation": null,
+  "orientation_error": "S1 Z order is not verified. A selected teacher direction is not an S1 calibration. Download labels/source for review, but do not train from this segment yet.",
+  "original_ct": "/Users/priyank/Documents/Vesuvius/donor-labels-20260906/prepared/source-814-approved-r000001/ct.npy",
+  "label_directory": "labels/source-814-approved-r000001"
+}

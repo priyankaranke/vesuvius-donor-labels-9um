@@ -1,0 +1,19 @@
+{
+  "id": "9b",
+  "shape": [
+    16,
+    6912,
+    5632
+  ],
+  "recipe": {
+    "kind": "resampled_high_resolution",
+    "source": "existing measured released stack",
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 9.36,
+    "normal_sign": -1
+  },
+  "samples": 2802,
+  "missing_labeled_ct_pixels": 0,
+  "rendered_tiles": 230,
+  "orientation_resolved": true
+}

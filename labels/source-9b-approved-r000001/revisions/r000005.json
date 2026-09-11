@@ -1,0 +1,11 @@
+{
+  "revision": 5,
+  "parent": 4,
+  "time_utc": "2026-09-09T23:03:54Z",
+  "operation": {
+    "revision": 4,
+    "label_teacher": "canonical",
+    "restore": 3
+  },
+  "training_orientation": null
+}

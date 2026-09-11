@@ -1,0 +1,89 @@
+{
+  "revision": 153,
+  "parent": 152,
+  "time_utc": "2026-09-10T00:15:37Z",
+  "operation": {
+    "revision": 152,
+    "label_teacher": "canonical-forward",
+    "strokes": [
+      {
+        "value": 1,
+        "radius": 145,
+        "points": [
+          [
+            1082.3125166806024,
+            4716.9882863142175
+          ],
+          [
+            1082.3125166806024,
+            4716.447972241773
+          ],
+          [
+            1081.8675521503537,
+            4715.907658169328
+          ],
+          [
+            1080.977623089856,
+            4715.907658169328
+          ],
+          [
+            1078.9752827037364,
+            4715.907658169328
+          ],
+          [
+            1076.7186768717602,
+            4717.4491424348325
+          ],
+          [
+            1074.3826130879543,
+            4719.73753144754
+          ],
+          [
+            1071.4426688702388,
+            4722.629800894158
+          ],
+          [
+            1069.5992443877794,
+            4724.870515135768
+          ],
+          [
+            1067.8193862667845,
+            4727.238362100306
+          ],
+          [
+            1065.960070193959,
+            4729.6221006552105
+          ],
+          [
+            1064.1484288922318,
+            4732.005839210115
+          ],
+          [
+            1061.7170155662293,
+            4735.565555452105
+          ],
+          [
+            1061.0972435419544,
+            4736.693858368093
+          ],
+          [
+            1059.9053742645021,
+            4737.790378103349
+          ]
+        ]
+      }
+    ]
+  },
+  "training_orientation": {
+    "status": "selected_from_labeling",
+    "normal_sign": 1,
+    "teacher_id": "canonical-forward",
+    "teacher_model": "scrollprize/ink_canonical_2um",
+    "checkpoint_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "geometry_fingerprint": "a7e8d0d0bf4a0904a9269984915a7f87593a860abe7250b3dff11d924e1d8104",
+    "reference": "User-selected prediction direction in Donor Label Studio",
+    "s1_orientation_verification": "unverified",
+    "selection_method": "explicit_segment_direction",
+    "label_revision": 1
+  }
+}

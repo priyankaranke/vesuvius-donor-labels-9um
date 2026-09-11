@@ -1,0 +1,15 @@
+{
+  "revision": 3,
+  "parent": 2,
+  "time_utc": "2026-09-06T22:48:54Z",
+  "operation": {
+    "revision": 2,
+    "seed_teacher": {
+      "x": 113,
+      "y": 43,
+      "size": 2048,
+      "teacher": "canonical",
+      "threshold": 0.55
+    }
+  }
+}

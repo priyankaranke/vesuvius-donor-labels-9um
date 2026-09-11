@@ -1,0 +1,196 @@
+{
+  "id": "814-expanded-20250928235953",
+  "name": "814 \u00b7 full 20250928235953",
+  "scroll": "PHerc0814",
+  "mesh": "meshes/PHerc0814-hr/20250928235953",
+  "geometry_um": 2.399,
+  "geometry_shape": [
+    74568,
+    23891,
+    23891
+  ],
+  "matrix_to_hr": null,
+  "hr_um": 2.399,
+  "source_volume": "20260309142202",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20260309142202-2.399um-0.2m-78keV-masked.zarr/",
+  "target_um": 9.36,
+  "normal_signs": [
+    1,
+    -1
+  ],
+  "kind": "resampled_high_resolution",
+  "acquisition_energy_keV": 78,
+  "shape": [
+    65,
+    5024,
+    52599
+  ],
+  "spacing_um": [
+    9.36,
+    9.36,
+    9.36
+  ],
+  "split_group": "PHerc0814",
+  "source_spacing_um": 2.399,
+  "source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20260309142202-2.399um-0.2m-78keV-masked.zarr/",
+  "source_coverage": "complete grown or published surface; unlabelled regions remain unknown",
+  "source_counts": {
+    "ink": 0,
+    "background": 0,
+    "validation": 0,
+    "valid": 94319421
+  },
+  "valid_area_cm2": 82.632867460416,
+  "canvas_area_cm2": 231.514830084096,
+  "focus": [
+    2643,
+    2000
+  ],
+  "teachers": [
+    {
+      "id": "canonical-published",
+      "name": "Released April canonical \u00b7 full surface",
+      "file": "canonical-published.png",
+      "valid_file": "canonical-published-valid.png",
+      "source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20250928235953-auto_grown_20250928235953722/ink-detection/PHerc0814-20250928235953-2.399um-0.22m-78keV-volume-20260309142202-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+      "model_id": "20260417190342",
+      "model": "new_canon_autoresearch_recipe",
+      "checkpoint_note": "Released S3-registry inference; exact checkpoint bytes not verified against the public HF checkpoint."
+    }
+  ],
+  "default_teacher": "canonical-published",
+  "training_split_policy": "donor",
+  "published_training_pixels": 0,
+  "alignment_confidence": "High: same published transformed mesh, scan and UV lineage; exact renderer pixel-center mapping; independent CT comparisons at three interior positions without a fitted shift.",
+  "native_domain_confidence": "Resampled source; native acquisition equivalence is unverified.",
+  "method": "Published full-resolution April canonical scores area-resampled onto the exact prepared 9.36 um physical UV canvas. No inter-scan or fitted image registration.",
+  "sampling": {
+    "uv_origin": "first mesh vertex",
+    "pixel_centers": "(index+0.5)*pitch_um",
+    "ct_offsets_um": [
+      -299.52,
+      -290.15999999999997,
+      -280.79999999999995,
+      -271.44,
+      -262.08,
+      -252.71999999999997,
+      -243.35999999999999,
+      -234.0,
+      -224.64,
+      -215.27999999999997,
+      -205.92,
+      -196.56,
+      -187.2,
+      -177.83999999999997,
+      -168.48,
+      -159.12,
+      -149.76,
+      -140.39999999999998,
+      -131.04,
+      -121.67999999999999,
+      -112.32,
+      -102.96,
+      -93.6,
+      -84.24,
+      -74.88,
+      -65.52,
+      -56.16,
+      -46.8,
+      -37.44,
+      -28.08,
+      -18.72,
+      -9.36,
+      0.0,
+      9.36,
+      18.72,
+      28.08,
+      37.44,
+      46.8,
+      56.16,
+      65.52,
+      74.88,
+      84.24,
+      93.6,
+      102.96,
+      112.32,
+      121.67999999999999,
+      131.04,
+      140.39999999999998,
+      149.76,
+      159.12,
+      168.48,
+      177.83999999999997,
+      187.2,
+      196.56,
+      205.92,
+      215.27999999999997,
+      224.64,
+      234.0,
+      243.35999999999999,
+      252.71999999999997,
+      262.08,
+      271.44,
+      280.79999999999995,
+      290.15999999999997,
+      299.52
+    ],
+    "raw_pyramid_level": 2,
+    "raw_pyramid_center_offset_L0": 1.5,
+    "published_teacher_layers": [
+      23,
+      85
+    ]
+  },
+  "label_alignment_note": "CT and new predictions use one 3D mesh and one UV origin. Teacher scores are uncalibrated predictions; unknown pixels must be excluded from training loss.",
+  "ink_quality_confidence": "Recognizable letter forms in released teacher; manual refinement required. Coverage is segmented papyrus area, not verified ink area.",
+  "readability_status": "accepted",
+  "readability_evidence": "Assistant inspected released full-surface prediction: recognizable letter rows in multiple regions. Weak and damaged regions remain for user review.",
+  "teacher_source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20250928235953-auto_grown_20250928235953722/ink-detection/PHerc0814-20250928235953-2.399um-0.22m-78keV-volume-20260309142202-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+  "teacher_uv_mapping": {
+    "source_pixel_index": "(output_index+0.5)*target_um/source_um-beta",
+    "beta_xy": [
+      0.5,
+      0.5
+    ],
+    "source_canvas_xy": [
+      205240,
+      19620
+    ],
+    "source_box_xyxy": [
+      0.0,
+      0.0,
+      205221.609375,
+      19601.767578125
+    ],
+    "renderer_revision": "862bd17259eb3bd64faf7c20a5ac1dd353fc6688"
+  },
+  "ct_alignment_evidence": [
+    {
+      "source_center_xy": [
+        30781,
+        11347
+      ],
+      "valid_pixels": 4096,
+      "zero_shift_correlation": 0.9997856528852308,
+      "mean_absolute_difference": 0.50732421875
+    },
+    {
+      "source_center_xy": [
+        102610,
+        9217
+      ],
+      "valid_pixels": 4096,
+      "zero_shift_correlation": 0.9999016995489229,
+      "mean_absolute_difference": 0.49951171875
+    },
+    {
+      "source_center_xy": [
+        174439,
+        8709
+      ],
+      "valid_pixels": 4096,
+      "zero_shift_correlation": 0.999890962330736,
+      "mean_absolute_difference": 0.487548828125
+    }
+  ]
+}

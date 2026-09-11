@@ -1,0 +1,96 @@
+{
+  "id": "9b",
+  "kind": "resampled_high_resolution",
+  "shape": [
+    16,
+    6665,
+    5450
+  ],
+  "spacing_um": [
+    9.36,
+    9.36,
+    9.36
+  ],
+  "source_spacing_um": 2.401,
+  "source_shape": [
+    65,
+    25984,
+    21248
+  ],
+  "source_crop_xyxy": [
+    0,
+    0,
+    21248,
+    25984
+  ],
+  "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/auto_grown_20250919055754487_inp_hr_2um.zarr/0/",
+  "source_z_centers": [
+    2.262182423990005,
+    6.160558100791338,
+    10.05893377759267,
+    13.957309454394004,
+    17.855685131195337,
+    21.754060807996666,
+    25.652436484798002,
+    29.55081216159933,
+    33.44918783840067,
+    37.347563515202,
+    41.245939192003334,
+    45.14431486880466,
+    49.04269054560599,
+    52.94106622240733,
+    56.839441899208666,
+    60.737817576009995
+  ],
+  "xy_source_center_formula": "source_crop_origin_axis + (output_index + 0.5) * target_um / source_um - 0.5",
+  "method": "4x4x4 area mean of original planes 0:64, then linear resampling to 9.36 um; original plane 64 omitted",
+  "alignment_confidence": "high within the released annotation canvas; no cross-scan registration",
+  "native_domain_confidence": "low: downsampled 77 keV CT is not native 113/116 keV CT",
+  "split_group": "PHerc0009B",
+  "acquisition_energy_keV": 77,
+  "teachers": [
+    {
+      "id": "canonical",
+      "file": "teacher.png",
+      "name": "Canonical \u00b7 released teacher",
+      "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/preds/auto_grown_20250919055754487_inp_hr_2um_canonical_030726_reverse_070326.tif"
+    }
+  ],
+  "default_teacher": "canonical",
+  "annotation_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/auto_grown_20250919055754487_inp_hr_inklabels_v2.tif",
+  "teacher_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/preds/auto_grown_20250919055754487_inp_hr_2um_canonical_030726_reverse_070326.tif",
+  "label_alignment_note": "Released labels and teacher exactly match the original surface canvas. The same pixel-center mapping is applied to labels and CT. This confirms array alignment, not the correctness of every drawn letter. Native transfer remains unresolved: the direct mesh-to-original-volume check did not reproduce the released CT profiles.",
+  "name": "9B \u00b7 released annotations",
+  "focus": [
+    2340,
+    4807
+  ],
+  "source_counts": {
+    "ink": 658023,
+    "background": 2285751,
+    "validation": 835966,
+    "valid": 25805259
+  },
+  "valid_area_cm2": 22.607884188864,
+  "canvas_area_cm2": 31.823530127999998,
+  "native_transfer_attempt": {
+    "status": "unverified; excluded from native training pairs",
+    "test": "Three original CT depth profiles in one interior patch did not reproduce the released surface data under direct mesh sampling. This does not isolate whether the issue is UV rendering coordinates or the source volume frame.",
+    "best_correlations": [
+      0.4210072973541013,
+      0.06096307306244464,
+      -0.09994861328641681
+    ],
+    "published_landmark_residual_native_voxels": [
+      2.32,
+      1.34,
+      0.79,
+      0.69,
+      2.97,
+      4.91
+    ],
+    "native_voxel_um": 8.64
+  },
+  "training_split_policy": "donor",
+  "published_training_pixels": 2107808
+}

@@ -1,0 +1,2778 @@
+[
+  {
+    "id": "814-expanded-20250926051122-approved-r000001",
+    "scroll": "PHerc0814",
+    "label_revision": 82,
+    "shape_yx": [
+      5383,
+      51620
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 1315146,
+    "background_pixels": 2777948,
+    "label_directory": "labels/814-expanded-20250926051122-approved-r000001",
+    "mesh_directory": "labels/814-expanded-20250926051122-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -0.2565784107362609,
+          -0.01750353811241101,
+          0.003047343094489681,
+          6206.626964117317
+        ],
+        [
+          0.01718773217423211,
+          -0.25630259719473736,
+          -0.0028032312734607248,
+          6169.697706886097
+        ],
+        [
+          0.0032395930443115924,
+          -0.0028930911795679586,
+          0.2569927146212754,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": {
+      "method": "Original frozen S1 checkpoint average precision on saved training labels; no validation/target labels",
+      "patches": 128,
+      "supervised_pixels": 1176534,
+      "average_precision": {
+        "False": 0.6458959397399727,
+        "True": 0.3693123158769017
+      },
+      "selected_reverse": false,
+      "confidence_gap": 0.276583623863071
+    },
+    "legacy_stack": null,
+    "revision_count": 82
+  },
+  {
+    "id": "814-expanded-20250928235953",
+    "scroll": "PHerc0814",
+    "label_revision": 46,
+    "shape_yx": [
+      5024,
+      52599
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 580355,
+    "background_pixels": 1043736,
+    "label_directory": "labels/814-expanded-20250928235953",
+    "mesh_directory": "labels/814-expanded-20250928235953/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -0.2565784107362609,
+          -0.01750353811241101,
+          0.003047343094489681,
+          6206.626964117317
+        ],
+        [
+          0.01718773217423211,
+          -0.25630259719473736,
+          -0.0028032312734607248,
+          6169.697706886097
+        ],
+        [
+          0.0032395930443115924,
+          -0.0028930911795679586,
+          0.2569927146212754,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": {
+      "method": "Original frozen S1 checkpoint average precision on saved training labels; no validation/target labels",
+      "patches": 128,
+      "supervised_pixels": 1321359,
+      "average_precision": {
+        "False": 0.582068714644133,
+        "True": 0.3443839339762592
+      },
+      "selected_reverse": false,
+      "confidence_gap": 0.2376847806678738
+    },
+    "legacy_stack": null,
+    "revision_count": 46
+  },
+  {
+    "id": "814-native",
+    "scroll": "PHerc0814",
+    "label_revision": 4,
+    "shape_yx": [
+      2180,
+      3560
+    ],
+    "xy_pitch_um": 9.362,
+    "ink_pixels": 708661,
+    "background_pixels": 0,
+    "label_directory": "labels/814-native",
+    "mesh_directory": null,
+    "recipe": {
+      "kind": "native_low_resolution",
+      "source": "existing measured released stack",
+      "xy_pitch_um": 9.362,
+      "z_pitch_um": 9.362,
+      "normal_sign": 1
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": "814-native",
+    "revision_count": 4
+  },
+  {
+    "id": "814-reviewgrow-20260908-002-large-approved-r000003",
+    "scroll": "PHerc0814",
+    "label_revision": 2,
+    "shape_yx": [
+      13472,
+      13369
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 57605,
+    "background_pixels": 96571,
+    "label_directory": "labels/814-reviewgrow-20260908-002-large-approved-r000003",
+    "mesh_directory": "labels/814-reviewgrow-20260908-002-large-approved-r000003/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 2
+  },
+  {
+    "id": "814-wide-20260908-004-approved-r000004",
+    "scroll": "PHerc0814",
+    "label_revision": 6,
+    "shape_yx": [
+      14620,
+      14784
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 128107,
+    "background_pixels": 413354,
+    "label_directory": "labels/814-wide-20260908-004-approved-r000004",
+    "mesh_directory": "labels/814-wide-20260908-004-approved-r000004/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 6
+  },
+  {
+    "id": "814-wide-20260908-014-approved-r000002",
+    "scroll": "PHerc0814",
+    "label_revision": 3,
+    "shape_yx": [
+      14805,
+      14764
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 96480,
+    "background_pixels": 291503,
+    "label_directory": "labels/814-wide-20260908-014-approved-r000002",
+    "mesh_directory": "labels/814-wide-20260908-014-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 3
+  },
+  {
+    "id": "814-wide-20260908-028-approved-r000001",
+    "scroll": "PHerc0814",
+    "label_revision": 8,
+    "shape_yx": [
+      14518,
+      14477
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 310486,
+    "background_pixels": 834365,
+    "label_directory": "labels/814-wide-20260908-028-approved-r000001",
+    "mesh_directory": "labels/814-wide-20260908-028-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 8
+  },
+  {
+    "id": "814-wide-20260908-032-approved-r000001",
+    "scroll": "PHerc0814",
+    "label_revision": 7,
+    "shape_yx": [
+      14559,
+      14559
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 125704,
+    "background_pixels": 320224,
+    "label_directory": "labels/814-wide-20260908-032-approved-r000001",
+    "mesh_directory": "labels/814-wide-20260908-032-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 7
+  },
+  {
+    "id": "814-wide-20260908-035-approved-r000001",
+    "scroll": "PHerc0814",
+    "label_revision": 5,
+    "shape_yx": [
+      14600,
+      14292
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 127129,
+    "background_pixels": 362093,
+    "label_directory": "labels/814-wide-20260908-035-approved-r000001",
+    "mesh_directory": "labels/814-wide-20260908-035-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250804134230",
+      "source_volume": "20260309142202",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.362,
+      "matrix": [
+        [
+          -1.0263136429450437,
+          -0.07001415244964404,
+          0.012189372377958724,
+          6206.626964117317
+        ],
+        [
+          0.06875092869692843,
+          -1.0252103887789494,
+          -0.011212925093842899,
+          6169.697706886097
+        ],
+        [
+          0.01295837217724637,
+          -0.011572364718271834,
+          1.0279708584851015,
+          208.67500071034814
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.896,
+        -65.534,
+        -56.172,
+        -46.81,
+        -37.448,
+        -28.086,
+        -18.724,
+        -9.362,
+        0.0,
+        9.362,
+        18.724,
+        28.086,
+        37.448,
+        46.81,
+        56.172,
+        65.534
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 5
+  },
+  {
+    "id": "841-expanded-grown-a",
+    "scroll": "PHerc0841",
+    "label_revision": 16,
+    "shape_yx": [
+      4355,
+      4848
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 460908,
+    "background_pixels": 942764,
+    "label_directory": "labels/841-expanded-grown-a",
+    "mesh_directory": "labels/841-expanded-grown-a/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 16
+  },
+  {
+    "id": "841-expanded-grown-a-approved-r000002",
+    "scroll": "PHerc0841",
+    "label_revision": 14,
+    "shape_yx": [
+      4806,
+      5423
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 439390,
+    "background_pixels": 811199,
+    "label_directory": "labels/841-expanded-grown-a-approved-r000002",
+    "mesh_directory": "labels/841-expanded-grown-a-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 14
+  },
+  {
+    "id": "841-expanded-grown-b",
+    "scroll": "PHerc0841",
+    "label_revision": 18,
+    "shape_yx": [
+      3718,
+      5032
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 604608,
+    "background_pixels": 1966287,
+    "label_directory": "labels/841-expanded-grown-b",
+    "mesh_directory": "labels/841-expanded-grown-b/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 18
+  },
+  {
+    "id": "841-expanded-grown-b-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 11,
+    "shape_yx": [
+      3923,
+      5525
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 437810,
+    "background_pixels": 1053022,
+    "label_directory": "labels/841-expanded-grown-b-approved-r000001",
+    "mesh_directory": "labels/841-expanded-grown-b-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 11
+  },
+  {
+    "id": "841-expanded-layer-03-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 3,
+    "shape_yx": [
+      2773,
+      2609
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 67113,
+    "background_pixels": 111310,
+    "label_directory": "labels/841-expanded-layer-03-approved-r000001",
+    "mesh_directory": "labels/841-expanded-layer-03-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 3
+  },
+  {
+    "id": "841-expanded-layer-05-approved-r000002",
+    "scroll": "PHerc0841",
+    "label_revision": 7,
+    "shape_yx": [
+      3595,
+      3554
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 247672,
+    "background_pixels": 600076,
+    "label_directory": "labels/841-expanded-layer-05-approved-r000002",
+    "mesh_directory": "labels/841-expanded-layer-05-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 7
+  },
+  {
+    "id": "841-expanded-layer-08",
+    "scroll": "PHerc0841",
+    "label_revision": 17,
+    "shape_yx": [
+      4005,
+      4005
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 374849,
+    "background_pixels": 857693,
+    "label_directory": "labels/841-expanded-layer-08",
+    "mesh_directory": "labels/841-expanded-layer-08/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 17
+  },
+  {
+    "id": "841-expanded-layer-08-approved-r000004",
+    "scroll": "PHerc0841",
+    "label_revision": 11,
+    "shape_yx": [
+      5156,
+      5279
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 346498,
+    "background_pixels": 710936,
+    "label_directory": "labels/841-expanded-layer-08-approved-r000004",
+    "mesh_directory": "labels/841-expanded-layer-08-approved-r000004/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 11
+  },
+  {
+    "id": "841-expanded-layer-10",
+    "scroll": "PHerc0841",
+    "label_revision": 11,
+    "shape_yx": [
+      3184,
+      3184
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 388442,
+    "background_pixels": 746467,
+    "label_directory": "labels/841-expanded-layer-10",
+    "mesh_directory": "labels/841-expanded-layer-10/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 11
+  },
+  {
+    "id": "841-expanded-layer-11",
+    "scroll": "PHerc0841",
+    "label_revision": 5,
+    "shape_yx": [
+      2732,
+      2732
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 145379,
+    "background_pixels": 332089,
+    "label_directory": "labels/841-expanded-layer-11",
+    "mesh_directory": "labels/841-expanded-layer-11/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 5
+  },
+  {
+    "id": "841-expanded-w00",
+    "scroll": "PHerc0841",
+    "label_revision": 12,
+    "shape_yx": [
+      4108,
+      4889
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 469811,
+    "background_pixels": 1174871,
+    "label_directory": "labels/841-expanded-w00",
+    "mesh_directory": "labels/841-expanded-w00/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 12
+  },
+  {
+    "id": "841-more-20260907-030-approved-r000006",
+    "scroll": "PHerc0841",
+    "label_revision": 8,
+    "shape_yx": [
+      4765,
+      4765
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 154413,
+    "background_pixels": 326303,
+    "label_directory": "labels/841-more-20260907-030-approved-r000006",
+    "mesh_directory": "labels/841-more-20260907-030-approved-r000006/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 8
+  },
+  {
+    "id": "841-more-20260907-050-approved-r000002",
+    "scroll": "PHerc0841",
+    "label_revision": 2,
+    "shape_yx": [
+      4026,
+      3636
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 54462,
+    "background_pixels": 80473,
+    "label_directory": "labels/841-more-20260907-050-approved-r000002",
+    "mesh_directory": "labels/841-more-20260907-050-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 2
+  },
+  {
+    "id": "841-more-20260907-113-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 17,
+    "shape_yx": [
+      4231,
+      4416
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 494340,
+    "background_pixels": 1249594,
+    "label_directory": "labels/841-more-20260907-113-approved-r000001",
+    "mesh_directory": "labels/841-more-20260907-113-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 17
+  },
+  {
+    "id": "841-wide-20260908-026-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 2,
+    "shape_yx": [
+      2342,
+      2342
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 43620,
+    "background_pixels": 155709,
+    "label_directory": "labels/841-wide-20260908-026-approved-r000001",
+    "mesh_directory": "labels/841-wide-20260908-026-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 2
+  },
+  {
+    "id": "841-wide-20260908-040-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 3,
+    "shape_yx": [
+      2486,
+      2629
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 59528,
+    "background_pixels": 119373,
+    "label_directory": "labels/841-wide-20260908-040-approved-r000001",
+    "mesh_directory": "labels/841-wide-20260908-040-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 3
+  },
+  {
+    "id": "841-wide-20260908-120-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 9,
+    "shape_yx": [
+      3677,
+      3595
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 216683,
+    "background_pixels": 594437,
+    "label_directory": "labels/841-wide-20260908-120-approved-r000001",
+    "mesh_directory": "labels/841-wide-20260908-120-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 9
+  },
+  {
+    "id": "841-wide-20260908-138-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 2,
+    "shape_yx": [
+      3102,
+      2835
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 43657,
+    "background_pixels": 90680,
+    "label_directory": "labels/841-wide-20260908-138-approved-r000001",
+    "mesh_directory": "labels/841-wide-20260908-138-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 2
+  },
+  {
+    "id": "841-wide-20260908-160-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 7,
+    "shape_yx": [
+      3574,
+      4334
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 168241,
+    "background_pixels": 579561,
+    "label_directory": "labels/841-wide-20260908-160-approved-r000001",
+    "mesh_directory": "labels/841-wide-20260908-160-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution_mesh_derived_affine",
+      "volume_id": "20250821151531",
+      "source_volume": "20260319124803",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.366,
+      "matrix": [
+        [
+          1.0254361365022744,
+          0.0035657098422584277,
+          0.0004988027718623516,
+          -81.50512802792237
+        ],
+        [
+          -0.0028396559131153793,
+          1.0257641060055425,
+          -0.0006003501869395713,
+          -61.145824039353144
+        ],
+        [
+          -2.9385715359188414e-05,
+          0.0006015680556569281,
+          1.025831056140028,
+          12788.96485394228
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -74.928,
+        -65.562,
+        -56.196,
+        -46.83,
+        -37.464,
+        -28.098,
+        -18.732,
+        -9.366,
+        0.0,
+        9.366,
+        18.732,
+        28.098,
+        37.464,
+        46.83,
+        56.196,
+        65.562
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 7
+  },
+  {
+    "id": "9b",
+    "scroll": "PHerc0009B",
+    "label_revision": 5,
+    "shape_yx": [
+      6665,
+      5450
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 658023,
+    "background_pixels": 2285751,
+    "label_directory": "labels/9b",
+    "mesh_directory": null,
+    "recipe": {
+      "kind": "resampled_high_resolution",
+      "source": "existing measured released stack",
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.36,
+      "normal_sign": -1
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": "9b",
+    "revision_count": 5
+  },
+  {
+    "id": "9b-expanded-20250919125754-approved-r000001",
+    "scroll": "PHerc0009B",
+    "label_revision": 54,
+    "shape_yx": [
+      6628,
+      5410
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 1744015,
+    "background_pixels": 3176886,
+    "label_directory": "labels/9b-expanded-20250919125754-approved-r000001",
+    "mesh_directory": "labels/9b-expanded-20250919125754-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.0,
+          -1.4316057458384283e-19,
+          1.5556193143174044e-17,
+          7.105427357601002e-15
+        ],
+        [
+          -6.995996774652353e-20,
+          1.0000000000000002,
+          1.519294987996128e-18,
+          0.0
+        ],
+        [
+          -9.020734258371118e-18,
+          -7.586284668322515e-19,
+          1.0000000000000002,
+          -2.842170943040401e-14
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 54
+  },
+  {
+    "id": "9b-expanded-20250919131352-approved-r000002",
+    "scroll": "PHerc0009B",
+    "label_revision": 162,
+    "shape_yx": [
+      6960,
+      5520
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 2003725,
+    "background_pixels": 3980390,
+    "label_directory": "labels/9b-expanded-20250919131352-approved-r000002",
+    "mesh_directory": "labels/9b-expanded-20250919131352-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.0,
+          -1.4316057458384283e-19,
+          1.5556193143174044e-17,
+          7.105427357601002e-15
+        ],
+        [
+          -6.995996774652353e-20,
+          1.0000000000000002,
+          1.519294987996128e-18,
+          0.0
+        ],
+        [
+          -9.020734258371118e-18,
+          -7.586284668322515e-19,
+          1.0000000000000002,
+          -2.842170943040401e-14
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 162
+  },
+  {
+    "id": "9b-expanded-20250919132115-approved-r000001",
+    "scroll": "PHerc0009B",
+    "label_revision": 48,
+    "shape_yx": [
+      6739,
+      5964
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 1390597,
+    "background_pixels": 2340827,
+    "label_directory": "labels/9b-expanded-20250919132115-approved-r000001",
+    "mesh_directory": "labels/9b-expanded-20250919132115-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.0,
+          -1.4316057458384283e-19,
+          1.5556193143174044e-17,
+          7.105427357601002e-15
+        ],
+        [
+          -6.995996774652353e-20,
+          1.0000000000000002,
+          1.519294987996128e-18,
+          0.0
+        ],
+        [
+          -9.020734258371118e-18,
+          -7.586284668322515e-19,
+          1.0000000000000002,
+          -2.842170943040401e-14
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 48
+  },
+  {
+    "id": "9b-more-20260907-001-approved-r000002",
+    "scroll": "PHerc0009B",
+    "label_revision": 10,
+    "shape_yx": [
+      10138,
+      10590
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 221529,
+    "background_pixels": 509578,
+    "label_directory": "labels/9b-more-20260907-001-approved-r000002",
+    "mesh_directory": "labels/9b-more-20260907-001-approved-r000002/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 10
+  },
+  {
+    "id": "9b-more-20260907-002-approved-r000004",
+    "scroll": "PHerc0009B",
+    "label_revision": 38,
+    "shape_yx": [
+      10795,
+      10056
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 901109,
+    "background_pixels": 2113274,
+    "label_directory": "labels/9b-more-20260907-002-approved-r000004",
+    "mesh_directory": "labels/9b-more-20260907-002-approved-r000004/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 38
+  },
+  {
+    "id": "9b-more-20260907-003-approved-r000007",
+    "scroll": "PHerc0009B",
+    "label_revision": 22,
+    "shape_yx": [
+      5398,
+      5911
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 608592,
+    "background_pixels": 1327138,
+    "label_directory": "labels/9b-more-20260907-003-approved-r000007",
+    "mesh_directory": "labels/9b-more-20260907-003-approved-r000007/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 22
+  },
+  {
+    "id": "9b-more-20260907-004-approved-r000004",
+    "scroll": "PHerc0009B",
+    "label_revision": 7,
+    "shape_yx": [
+      6567,
+      6567
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 200811,
+    "background_pixels": 349654,
+    "label_directory": "labels/9b-more-20260907-004-approved-r000004",
+    "mesh_directory": "labels/9b-more-20260907-004-approved-r000004/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 7
+  },
+  {
+    "id": "9b-more-20260907-005-approved-r000007",
+    "scroll": "PHerc0009B",
+    "label_revision": 7,
+    "shape_yx": [
+      9604,
+      10487
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 290001,
+    "background_pixels": 468302,
+    "label_directory": "labels/9b-more-20260907-005-approved-r000007",
+    "mesh_directory": "labels/9b-more-20260907-005-approved-r000007/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 7
+  },
+  {
+    "id": "9b-more-20260907-010-approved-r000006",
+    "scroll": "PHerc0009B",
+    "label_revision": 20,
+    "shape_yx": [
+      7019,
+      6855
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 421593,
+    "background_pixels": 672680,
+    "label_directory": "labels/9b-more-20260907-010-approved-r000006",
+    "mesh_directory": "labels/9b-more-20260907-010-approved-r000006/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 20
+  },
+  {
+    "id": "9b-wide-20260908-024-approved-r000001",
+    "scroll": "PHerc0009B",
+    "label_revision": 4,
+    "shape_yx": [
+      10302,
+      9748
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 67729,
+    "background_pixels": 105160,
+    "label_directory": "labels/9b-wide-20260908-024-approved-r000001",
+    "mesh_directory": "labels/9b-wide-20260908-024-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": -1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 4
+  },
+  {
+    "id": "9b-wide-20260908-025-approved-r000001",
+    "scroll": "PHerc0009B",
+    "label_revision": 4,
+    "shape_yx": [
+      2340,
+      2340
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 111967,
+    "background_pixels": 235334,
+    "label_directory": "labels/9b-wide-20260908-025-approved-r000001",
+    "mesh_directory": "labels/9b-wide-20260908-025-approved-r000001/mesh",
+    "recipe": {
+      "kind": "native_low_resolution",
+      "volume_id": "20250521125136",
+      "source_volume": "20260319104112",
+      "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+      "level": 0,
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 8.64,
+      "matrix": [
+        [
+          1.110709618923774,
+          0.0016944221138936056,
+          0.04249579623115847,
+          -50.119403010604934
+        ],
+        [
+          -0.0024866775640837884,
+          1.1090800990480214,
+          -0.032870888278498135,
+          133.0058074289684
+        ],
+        [
+          -0.04238503186380815,
+          0.028904928672715192,
+          1.1093637955025921,
+          250.4726348647675
+        ]
+      ],
+      "normal_sign": 1,
+      "offsets_um": [
+        -69.12,
+        -60.480000000000004,
+        -51.84,
+        -43.2,
+        -34.56,
+        -25.92,
+        -17.28,
+        -8.64,
+        0.0,
+        8.64,
+        17.28,
+        25.92,
+        34.56,
+        43.2,
+        51.84,
+        60.480000000000004
+      ],
+      "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+      "limitation": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": null,
+    "revision_count": 4
+  },
+  {
+    "id": "source-814-approved-r000001",
+    "scroll": "PHerc0814",
+    "label_revision": 4,
+    "shape_yx": [
+      2628,
+      3378
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 288657,
+    "background_pixels": 650405,
+    "label_directory": "labels/source-814-approved-r000001",
+    "mesh_directory": null,
+    "recipe": {
+      "kind": "resampled_high_resolution",
+      "source": "existing measured released stack",
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.36,
+      "normal_sign": null
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": true,
+    "depth_calibration": {
+      "method": "Original frozen S1 checkpoint average precision on saved training labels; no validation/target labels",
+      "patches": 128,
+      "supervised_pixels": 1358450,
+      "average_precision": {
+        "False": 0.29141320694275286,
+        "True": 0.4749297274073865
+      },
+      "selected_reverse": true,
+      "confidence_gap": 0.18351652046463363
+    },
+    "legacy_stack": "814",
+    "revision_count": 4
+  },
+  {
+    "id": "source-841-grow-a-approved-r000001",
+    "scroll": "PHerc0841",
+    "label_revision": 2,
+    "shape_yx": [
+      2661,
+      2136
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 369155,
+    "background_pixels": 749921,
+    "label_directory": "labels/source-841-grow-a-approved-r000001",
+    "mesh_directory": null,
+    "recipe": null,
+    "model_depth_resolved": false,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": "841-grow-a",
+    "revision_count": 2
+  },
+  {
+    "id": "source-9b-approved-r000001",
+    "scroll": "PHerc0009B",
+    "label_revision": 49,
+    "shape_yx": [
+      6665,
+      5450
+    ],
+    "xy_pitch_um": 9.36,
+    "ink_pixels": 1197568,
+    "background_pixels": 3321378,
+    "label_directory": "labels/source-9b-approved-r000001",
+    "mesh_directory": null,
+    "recipe": {
+      "kind": "resampled_high_resolution",
+      "source": "existing measured released stack",
+      "xy_pitch_um": 9.36,
+      "z_pitch_um": 9.36,
+      "normal_sign": -1
+    },
+    "model_depth_resolved": true,
+    "runtime_reverse": false,
+    "depth_calibration": null,
+    "legacy_stack": "9b",
+    "revision_count": 49
+  }
+]

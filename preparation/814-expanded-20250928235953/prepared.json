@@ -1,0 +1,74 @@
+{
+  "id": "814-expanded-20250928235953",
+  "shape": [
+    16,
+    5120,
+    52736
+  ],
+  "recipe": {
+    "kind": "native_low_resolution",
+    "volume_id": "20250804134230",
+    "source_volume": "20260309142202",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr/0/",
+    "level": 0,
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 9.362,
+    "matrix": [
+      [
+        -0.2565784107362609,
+        -0.01750353811241101,
+        0.003047343094489681,
+        6206.626964117317
+      ],
+      [
+        0.01718773217423211,
+        -0.25630259719473736,
+        -0.0028032312734607248,
+        6169.697706886097
+      ],
+      [
+        0.0032395930443115924,
+        -0.0028930911795679586,
+        0.2569927146212754,
+        208.67500071034814
+      ]
+    ],
+    "normal_sign": 1,
+    "offsets_um": [
+      -74.896,
+      -65.534,
+      -56.172,
+      -46.81,
+      -37.448,
+      -28.086,
+      -18.724,
+      -9.362,
+      0.0,
+      9.362,
+      18.724,
+      28.086,
+      37.448,
+      46.81,
+      56.172,
+      65.534
+    ],
+    "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+    "limitation": null
+  },
+  "samples": 2408,
+  "missing_labeled_ct_pixels": 0,
+  "rendered_tiles": 246,
+  "orientation_resolved": true,
+  "runtime_reverse": false,
+  "depth_calibration": {
+    "method": "Original frozen S1 checkpoint average precision on saved training labels; no validation/target labels",
+    "patches": 128,
+    "supervised_pixels": 1321359,
+    "average_precision": {
+      "False": 0.582068714644133,
+      "True": 0.3443839339762592
+    },
+    "selected_reverse": false,
+    "confidence_gap": 0.2376847806678738
+  }
+}

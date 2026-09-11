@@ -1,0 +1,31 @@
+{
+  "id": "source-814-approved-r000001",
+  "shape": [
+    16,
+    2816,
+    3584
+  ],
+  "recipe": {
+    "kind": "resampled_high_resolution",
+    "source": "existing measured released stack",
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 9.36,
+    "normal_sign": null
+  },
+  "samples": 1242,
+  "missing_labeled_ct_pixels": 0,
+  "rendered_tiles": 123,
+  "orientation_resolved": true,
+  "runtime_reverse": true,
+  "depth_calibration": {
+    "method": "Original frozen S1 checkpoint average precision on saved training labels; no validation/target labels",
+    "patches": 128,
+    "supervised_pixels": 1358450,
+    "average_precision": {
+      "False": 0.29141320694275286,
+      "True": 0.4749297274073865
+    },
+    "selected_reverse": true,
+    "confidence_gap": 0.18351652046463363
+  }
+}

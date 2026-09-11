@@ -1,0 +1,148 @@
+{
+  "id": "814-native",
+  "kind": "native_low_resolution",
+  "shape": [
+    28,
+    2180,
+    3560
+  ],
+  "spacing_um": [
+    9.362,
+    9.362,
+    9.362
+  ],
+  "source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/surface-volumes/9.362um-1.2m-113keV-volume-20250804134230.zarr/0/",
+  "source_spacing_um": 9.362,
+  "source_volume": "20250804134230",
+  "teacher_volume": "20260309142202",
+  "split_group": "PHerc0814",
+  "method": "Published native render and 3D-constrained UV affine transfer from the matching official high-resolution teacher",
+  "alignment_confidence": "medium-high: exact mesh mapping; independent CT texture correlations 0.64\u20130.72, with local best shifts 0\u20131 native pixels per axis (up to 13.2 \u00b5m diagonally)",
+  "native_domain_confidence": "high: actual native 113 keV CT",
+  "geometry_check": {
+    "fit_nodes": 9180,
+    "heldout_nodes": 2295,
+    "heldout_3d_error_native_voxels": {
+      "median": 0.00017727493575578015,
+      "p95": 0.00033096497674612446,
+      "p99": 0.0004100801515309015,
+      "max": 0.0007389784903441012
+    },
+    "native_mesh_yx1_to_hr_mesh_yx": [
+      [
+        3.908256806163892,
+        1.0531605621828925e-08
+      ],
+      [
+        1.3166011373438649e-08,
+        3.8820223850431064
+      ],
+      [
+        1.4541248220272556,
+        1.4410101772253976
+      ]
+    ],
+    "affine_xyz_hr_to_native": [
+      [
+        -0.2565784107362609,
+        -0.01750353811241101,
+        0.003047343094489681,
+        6206.626964117317
+      ],
+      [
+        0.01718773217423211,
+        -0.25630259719473736,
+        -0.0028032312734607248,
+        6169.697706886097
+      ],
+      [
+        0.0032395930443115924,
+        -0.0028930911795679586,
+        0.2569927146212754,
+        208.67500071034814
+      ]
+    ]
+  },
+  "teacher_source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/ink-detection/PHerc0814-20260226000000-2.399um-0.22m-78keV-volume-20260309142202-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif",
+  "label_alignment_note": "Actual source/native papyrus texture agrees in four interior patches. The measured 0\u20131 pixel local shifts were NOT applied to the labels. Cross-scan errors elsewhere remain possible; review fine boundaries and exclude uncertain regions.",
+  "name": "814 \u00b7 native scan + transferred teacher",
+  "focus": [
+    1268,
+    578
+  ],
+  "source_counts": {
+    "ink": 0,
+    "background": 0,
+    "validation": 0,
+    "valid": 4384400
+  },
+  "valid_area_cm2": 3.842796997136,
+  "canvas_area_cm2": 6.802111790752,
+  "ct_texture_check": [
+    {
+      "center_yx": [
+        600,
+        1200
+      ],
+      "best_shift_yx": [
+        1,
+        1
+      ],
+      "correlation_at_zero": 0.6726575270854357,
+      "correlation_at_best": 0.7488794496932643
+    },
+    {
+      "center_yx": [
+        1000,
+        1800
+      ],
+      "best_shift_yx": [
+        1,
+        0
+      ],
+      "correlation_at_zero": 0.682095831320671,
+      "correlation_at_best": 0.705915746825324
+    },
+    {
+      "center_yx": [
+        1300,
+        2400
+      ],
+      "best_shift_yx": [
+        0,
+        0
+      ],
+      "correlation_at_zero": 0.7174097861848605,
+      "correlation_at_best": 0.7174097861848605
+    },
+    {
+      "center_yx": [
+        1500,
+        1000
+      ],
+      "best_shift_yx": [
+        1,
+        1
+      ],
+      "correlation_at_zero": 0.6441260847217884,
+      "correlation_at_best": 0.735230795366687
+    }
+  ],
+  "teachers": [
+    {
+      "id": "canonical",
+      "file": "teacher.png",
+      "name": "2.399 \u00b5m \u00b7 April canonical",
+      "source_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0814/segments/20260226000000-46527_2um_try2/ink-detection/PHerc0814-20260226000000-2.399um-0.22m-78keV-volume-20260309142202-20260417190342-new_canon_autoresearch_recipe-tile256-stride128.tif"
+    }
+  ],
+  "default_teacher": "canonical",
+  "excluded_teacher": {
+    "name": "July fine-scan mrg20736 teacher",
+    "reason": "Global UV affine transfer fails: withheld 3D mapping residual median 1.95, p95 5.12 native voxels; a non-linear surface transfer and independent registration would be required. Not admitted to labels or training export.",
+    "evidence_directory": "rejected/814-fine-affine"
+  },
+  "acquisition_energy_keV": 113,
+  "training_split_policy": "donor",
+  "published_training_pixels": 0
+}

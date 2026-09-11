@@ -1,0 +1,22 @@
+{
+  "revision": 13,
+  "parent": 12,
+  "time_utc": "2026-09-10T04:24:25Z",
+  "operation": {
+    "revision": 12,
+    "label_teacher": "canonical-reverse",
+    "restore": 11
+  },
+  "training_orientation": {
+    "status": "selected_from_labeling",
+    "normal_sign": -1,
+    "teacher_id": "canonical-reverse",
+    "teacher_model": "scrollprize/ink_canonical_2um",
+    "checkpoint_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "geometry_fingerprint": "b4d432a3907f80f793263039b0ee5223dc72d7e8c5e40cfdeffb87bcfa965dc8",
+    "reference": "User-selected prediction direction in Donor Label Studio",
+    "s1_orientation_verification": "unverified",
+    "selection_method": "first_supervised_edit",
+    "label_revision": 1
+  }
+}

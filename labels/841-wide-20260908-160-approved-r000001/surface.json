@@ -1,0 +1,60 @@
+{
+  "id": "841-wide-20260908-160-approved-r000001",
+  "name": "841 \u00b7 fresh-area grow 160 \u00b7 approved r1",
+  "scroll": "PHerc0841",
+  "mesh": "approved-batches/reviewed-20260908-next/841-wide-20260908-160-approved-r000001/mesh",
+  "geometry_um": 9.612,
+  "geometry_shape": [
+    3781,
+    7618,
+    7618
+  ],
+  "matrix_to_hr": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ]
+  ],
+  "hr_um": 2.403,
+  "source_volume": "20260319124803",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20260319124803-2.403um-0.2m-77keV-masked.zarr/",
+  "target_um": 9.36,
+  "normal_signs": [
+    1,
+    -1
+  ],
+  "kind": "resampled_high_resolution",
+  "acquisition_energy_keV": 77,
+  "seed_selection": "Full-resolution M7 peak, local sheet planarity and tangent support, CT foreground; separated from existing surfaces",
+  "requested_grow_area_cm2": 100,
+  "growth_reported_area_cm2": 9.901970249701236,
+  "source_mesh": "wide-growth-20260908ac/841/outputs/841-wide-20260908-160",
+  "flatten_source_revision": "97621bcf46c79e46b5e6a40ea14e29288ae56bf4",
+  "flatten_config": "flatten_fast_nofilter.json; CPU eager backend",
+  "review_type": "Lasagna forward-flattened geometry; CT fiber review pending",
+  "review_id": "841-wide-20260908-160",
+  "review_shape": [
+    3574,
+    4334
+  ],
+  "approval_mask_file": "approved-batches/reviewed-20260908-next/841-wide-20260908-160-approved-r000001/approval.png",
+  "approval_revision": 1,
+  "approval_geometry_fingerprint": "338fcb264376c3cd46992b6336e3accb9c0eaea3ec1d458b5ac892fe1a9fd07e",
+  "approval_mask_sha256": "305d346cae4107aa059d3b3353cc41907f916ab54cbdb01cd6671d8e74efc57c",
+  "approved_pixels": 6044548,
+  "approved_canvas_cm2": 5.295604324608
+}

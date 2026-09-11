@@ -1,0 +1,19 @@
+{
+  "id": "814-native",
+  "shape": [
+    16,
+    2304,
+    3584
+  ],
+  "recipe": {
+    "kind": "native_low_resolution",
+    "source": "existing measured released stack",
+    "xy_pitch_um": 9.362,
+    "z_pitch_um": 9.362,
+    "normal_sign": 1
+  },
+  "samples": 2678,
+  "missing_labeled_ct_pixels": 0,
+  "rendered_tiles": 231,
+  "orientation_resolved": true
+}

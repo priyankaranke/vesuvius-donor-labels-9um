@@ -1,0 +1,53 @@
+{
+    "area_cm2": 15.670911169374964,
+    "area_vx2": 16961594.7405496,
+    "bbox": [
+        [
+            1927.43017578125,
+            1971.61474609375,
+            -13.713766098022461
+        ],
+        [
+            4498.8125,
+            4854.56396484375,
+            3512.4951171875
+        ]
+    ],
+    "elapsed_time_s": 1861.846951244,
+    "format": "tifxyz",
+    "max_gen": 97,
+    "scale": [
+        0.05000000074505806,
+        0.05000000074505806
+    ],
+    "seed": [
+        3807.665283203125,
+        3031.218017578125,
+        1506.282470703125
+    ],
+    "source": "vc_grow_seg_from_seed",
+    "target_volume": "127.0.0.1:18843",
+    "type": "seg",
+    "uuid": "841-m7-layer-08",
+    "vc_gsfs_mode": "explicit_seed",
+    "vc_gsfs_params": {
+        "cache_root": "/work/841-growth/cache-m7/layer-08",
+        "cache_size": 4000000000,
+        "generations": 320,
+        "min_area_cm": 0.1,
+        "mode": "seed",
+        "normal_grid_path": "/work/841-growth/normal-grids",
+        "snapshot-interval": 50,
+        "step_size": 20,
+        "thread_limit": 10,
+        "use_cuda": false,
+        "voxelsize": 9.612,
+        "x_max": 7617,
+        "x_min": 0,
+        "y_max": 7617,
+        "y_min": 0,
+        "z_max": 3780,
+        "z_min": 0
+    },
+    "vc_gsfs_version": "dev"
+}

@@ -1,0 +1,85 @@
+{
+  "revision": 8,
+  "parent": 7,
+  "time_utc": "2026-09-10T04:31:15Z",
+  "operation": {
+    "revision": 7,
+    "label_teacher": "canonical-forward",
+    "strokes": [
+      {
+        "value": 2,
+        "radius": 38,
+        "points": [
+          [
+            4808.3884700027775,
+            3582.2239549572923
+          ],
+          [
+            4807.84175051463,
+            3582.2239549572923
+          ],
+          [
+            4801.359219440881,
+            3578.0064046201546
+          ],
+          [
+            4795.9506016474215,
+            3574.0036369390746
+          ],
+          [
+            4789.136133741583,
+            3569.1026872417524
+          ],
+          [
+            4787.925540589256,
+            3567.4625287773097
+          ],
+          [
+            4787.027358573014,
+            3566.603398153078
+          ],
+          [
+            4786.34395921283,
+            3565.9981015769145
+          ],
+          [
+            4785.758188332672,
+            3564.7094056405667
+          ],
+          [
+            4783.044116587939,
+            3561.800076935782
+          ],
+          [
+            4776.132020202074,
+            3556.410984838328
+          ],
+          [
+            4772.636920617131,
+            3553.63833600558
+          ],
+          [
+            4770.059528744437,
+            3551.295252484948
+          ],
+          [
+            4769.21992381621,
+            3549.8308252845527
+          ]
+        ]
+      }
+    ]
+  },
+  "training_orientation": {
+    "status": "selected_from_labeling",
+    "normal_sign": 1,
+    "teacher_id": "canonical-forward",
+    "teacher_model": "scrollprize/ink_canonical_2um",
+    "checkpoint_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "geometry_fingerprint": "e20281f19fa428d837db34a6827286eefc7fefc71c88c1c591fbbb0931e05c29",
+    "reference": "User-selected prediction direction in Donor Label Studio",
+    "s1_orientation_verification": "unverified",
+    "selection_method": "first_supervised_edit",
+    "label_revision": 1
+  }
+}

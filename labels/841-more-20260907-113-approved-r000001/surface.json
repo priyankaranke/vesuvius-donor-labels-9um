@@ -1,0 +1,59 @@
+{
+  "id": "841-more-20260907-113-approved-r000001",
+  "name": "841 \u00b7 additional grow 113 \u00b7 approved r1",
+  "scroll": "PHerc0841",
+  "mesh": "approved-batches/evening-20260908/841-more-20260907-113-approved-r000001/mesh",
+  "geometry_um": 9.612,
+  "geometry_shape": [
+    3781,
+    7618,
+    7618
+  ],
+  "matrix_to_hr": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ]
+  ],
+  "hr_um": 2.403,
+  "source_volume": "20260319124803",
+  "volume_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20260319124803-2.403um-0.2m-77keV-masked.zarr/",
+  "target_um": 9.36,
+  "normal_signs": [
+    1,
+    -1
+  ],
+  "kind": "resampled_high_resolution",
+  "acquisition_energy_keV": 77,
+  "growth_reported_area_cm2": 11.804303884348265,
+  "additional_distinct_area_cm2": 9.559125285545225,
+  "source_mesh": "more-growth-20260907-topup/841/outputs/841-more-20260907-113",
+  "flatten_source_revision": "97621bcf46c79e46b5e6a40ea14e29288ae56bf4",
+  "flatten_config": "flatten_fast_nofilter.json; CPU eager backend",
+  "review_type": "Lasagna forward-flattened geometry; CT fiber review pending",
+  "review_id": "841-more-20260907-113",
+  "review_shape": [
+    4231,
+    4416
+  ],
+  "approval_mask_file": "approved-batches/evening-20260908/841-more-20260907-113-approved-r000001/approval.png",
+  "approval_revision": 1,
+  "approval_geometry_fingerprint": "a93af58d887c45e0996d456c249ab1014ddad6f4a1b4a10cfe84c6e8f51b2b80",
+  "approval_mask_sha256": "be7fab19539d6107d497acd0d21fe3458256e968b079590b91046cd1a5f1d992",
+  "approved_pixels": 13559904,
+  "approved_canvas_cm2": 11.879777654784
+}

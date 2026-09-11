@@ -1,0 +1,126 @@
+{
+  "id": "9b",
+  "scroll": "PHerc0009B",
+  "revision": 5,
+  "shape": [
+    6665,
+    5450
+  ],
+  "ink_pixels": 658023,
+  "background_pixels": 2285751,
+  "source_meta": {
+    "id": "9b",
+    "kind": "resampled_high_resolution",
+    "shape": [
+      16,
+      6665,
+      5450
+    ],
+    "spacing_um": [
+      9.36,
+      9.36,
+      9.36
+    ],
+    "source_spacing_um": 2.401,
+    "source_shape": [
+      65,
+      25984,
+      21248
+    ],
+    "source_crop_xyxy": [
+      0,
+      0,
+      21248,
+      25984
+    ],
+    "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/auto_grown_20250919055754487_inp_hr_2um.zarr/0/",
+    "source_z_centers": [
+      2.262182423990005,
+      6.160558100791338,
+      10.05893377759267,
+      13.957309454394004,
+      17.855685131195337,
+      21.754060807996666,
+      25.652436484798002,
+      29.55081216159933,
+      33.44918783840067,
+      37.347563515202,
+      41.245939192003334,
+      45.14431486880466,
+      49.04269054560599,
+      52.94106622240733,
+      56.839441899208666,
+      60.737817576009995
+    ],
+    "xy_source_center_formula": "source_crop_origin_axis + (output_index + 0.5) * target_um / source_um - 0.5",
+    "method": "4x4x4 area mean of original planes 0:64, then linear resampling to 9.36 um; original plane 64 omitted",
+    "alignment_confidence": "high within the released annotation canvas; no cross-scan registration",
+    "native_domain_confidence": "low: downsampled 77 keV CT is not native 113/116 keV CT",
+    "split_group": "PHerc0009B",
+    "acquisition_energy_keV": 77,
+    "teachers": [
+      {
+        "id": "canonical",
+        "file": "teacher.png",
+        "name": "Canonical \u00b7 released teacher",
+        "source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/preds/auto_grown_20250919055754487_inp_hr_2um_canonical_030726_reverse_070326.tif"
+      }
+    ],
+    "default_teacher": "canonical",
+    "annotation_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/auto_grown_20250919055754487_inp_hr_inklabels_v2.tif",
+    "teacher_source_url": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/0009b/auto_grown_20250919055754487_inp_hr_2um/preds/auto_grown_20250919055754487_inp_hr_2um_canonical_030726_reverse_070326.tif",
+    "label_alignment_note": "Released labels and teacher exactly match the original surface canvas. The same pixel-center mapping is applied to labels and CT. This confirms array alignment, not the correctness of every drawn letter. Native transfer remains unresolved: the direct mesh-to-original-volume check did not reproduce the released CT profiles.",
+    "name": "9B \u00b7 released annotations",
+    "focus": [
+      2340,
+      4807
+    ],
+    "source_counts": {
+      "ink": 658023,
+      "background": 2285751,
+      "validation": 835966,
+      "valid": 25805259
+    },
+    "valid_area_cm2": 22.607884188864,
+    "canvas_area_cm2": 31.823530127999998,
+    "native_transfer_attempt": {
+      "status": "unverified; excluded from native training pairs",
+      "test": "Three original CT depth profiles in one interior patch did not reproduce the released surface data under direct mesh sampling. This does not isolate whether the issue is UV rendering coordinates or the source volume frame.",
+      "best_correlations": [
+        0.4210072973541013,
+        0.06096307306244464,
+        -0.09994861328641681
+      ],
+      "published_landmark_residual_native_voxels": [
+        2.32,
+        1.34,
+        0.79,
+        0.69,
+        2.97,
+        4.91
+      ],
+      "native_voxel_um": 8.64
+    },
+    "training_split_policy": "donor",
+    "published_training_pixels": 2107808
+  },
+  "orientation": {
+    "s1_orientation_verification": "empirically_calibrated",
+    "normal_basis": "stored_depth_axis",
+    "normal_sign": -1,
+    "source_fingerprint": "51d26c453fbea9646fb38bcb2e8f198722868168165f0155ee8ca107a69c6af6",
+    "s1_reference": "priyankaranke/vesuvius-reproduction@bb3c9f71e1f47178174eb885398b7db7823c7bec:src/train.py",
+    "s1_source_blob": "03aa72b0d91b5c346db335c1bd72ea7cf43f0461",
+    "canonical_model_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "canonical_calibration_sha256": "2c2a6150f65dcf3a8d8f198af6089fdc5dd36917ac603972584011c0db879386",
+    "canonical_to_s1_sign": 1,
+    "canonical_selected_sign": -1,
+    "canonical_selection": "direct_same_released_stack_readability",
+    "training_support_sha256": "72d1908d5d6ab15e0a74378e6219a534b3b0518839a43bfb2dbb512a5b60fa6d",
+    "s1_orientation_evidence": "Retained direct R152 inference on this exact released 65-plane 9B source recovers the user-reviewed ring letter in reversed depth; forward fails. See expansion/model-reading-check/9b-ring-comparison.jpg. The prepared 16-plane source preserves ascending raw Z, so reverse it once. Canonical R152 has now been empirically calibrated to the same S1 direction.",
+    "readability_comparison_sha256": "4d3dc58ab9cd0e177ee3cb4359d6f114e0d4e1fc042729e2ef23f5f6b3bea6f7"
+  },
+  "orientation_error": null,
+  "original_ct": "/Users/priyank/Documents/Vesuvius/donor-labels-20260906/prepared/9b/ct.npy",
+  "label_directory": "labels/9b"
+}

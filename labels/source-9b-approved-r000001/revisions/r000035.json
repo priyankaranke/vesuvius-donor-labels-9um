@@ -1,0 +1,22 @@
+{
+  "revision": 35,
+  "parent": 34,
+  "time_utc": "2026-09-09T23:22:56Z",
+  "operation": {
+    "revision": 34,
+    "label_teacher": "canonical",
+    "strokes": [
+      {
+        "value": 1,
+        "radius": 237,
+        "points": [
+          [
+            4188.829375130737,
+            5676.710559749735
+          ]
+        ]
+      }
+    ]
+  },
+  "training_orientation": null
+}

@@ -1,0 +1,61 @@
+{
+  "revision": 156,
+  "parent": 155,
+  "time_utc": "2026-09-10T00:15:58Z",
+  "operation": {
+    "revision": 155,
+    "label_teacher": "canonical-forward",
+    "strokes": [
+      {
+        "value": 2,
+        "radius": 31,
+        "points": [
+          [
+            4548.5462100556515,
+            1406.949571501888
+          ],
+          [
+            4548.5462100556515,
+            1407.8453000111974
+          ],
+          [
+            4553.816426633682,
+            1422.6248204148037
+          ],
+          [
+            4559.805309108716,
+            1437.591818878498
+          ],
+          [
+            4562.763296278993,
+            1452.975435253499
+          ],
+          [
+            4562.763296278993,
+            1462.141029302247
+          ],
+          [
+            4562.763296278993,
+            1465.3385717715262
+          ],
+          [
+            4562.763296278993,
+            1468.546529688588
+          ]
+        ]
+      }
+    ]
+  },
+  "training_orientation": {
+    "status": "selected_from_labeling",
+    "normal_sign": 1,
+    "teacher_id": "canonical-forward",
+    "teacher_model": "scrollprize/ink_canonical_2um",
+    "checkpoint_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "geometry_fingerprint": "a7e8d0d0bf4a0904a9269984915a7f87593a860abe7250b3dff11d924e1d8104",
+    "reference": "User-selected prediction direction in Donor Label Studio",
+    "s1_orientation_verification": "unverified",
+    "selection_method": "explicit_segment_direction",
+    "label_revision": 1
+  }
+}

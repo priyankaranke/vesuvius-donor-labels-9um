@@ -1,0 +1,65 @@
+{
+  "revision": 149,
+  "parent": 148,
+  "time_utc": "2026-09-10T00:15:05Z",
+  "operation": {
+    "revision": 148,
+    "label_teacher": "canonical-forward",
+    "strokes": [
+      {
+        "value": 2,
+        "radius": 31,
+        "points": [
+          [
+            725.1808063848428,
+            3989.0739895982797
+          ],
+          [
+            725.7052288669217,
+            3988.533675525835
+          ],
+          [
+            726.6587242888834,
+            3987.9933614533898
+          ],
+          [
+            729.0742460245197,
+            3987.5483969231414
+          ],
+          [
+            730.6475134707566,
+            3986.451877187885
+          ],
+          [
+            731.7440332060125,
+            3985.879779934708
+          ],
+          [
+            732.8405529412685,
+            3984.195271355909
+          ],
+          [
+            733.8417231343283,
+            3983.6231741027323
+          ],
+          [
+            734.3184708453091,
+            3983.0987516206533
+          ]
+        ]
+      }
+    ]
+  },
+  "training_orientation": {
+    "status": "selected_from_labeling",
+    "normal_sign": 1,
+    "teacher_id": "canonical-forward",
+    "teacher_model": "scrollprize/ink_canonical_2um",
+    "checkpoint_sha256": "36dd0de84b7b7aa6590184192c7415466cd8a1ba7c1e59f42c6373846373c3e0",
+    "geometry_fingerprint": "a7e8d0d0bf4a0904a9269984915a7f87593a860abe7250b3dff11d924e1d8104",
+    "reference": "User-selected prediction direction in Donor Label Studio",
+    "s1_orientation_verification": "unverified",
+    "selection_method": "explicit_segment_direction",
+    "label_revision": 1
+  }
+}

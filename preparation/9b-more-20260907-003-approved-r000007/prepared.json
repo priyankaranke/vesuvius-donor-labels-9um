@@ -1,0 +1,62 @@
+{
+  "id": "9b-more-20260907-003-approved-r000007",
+  "shape": [
+    16,
+    5632,
+    6144
+  ],
+  "recipe": {
+    "kind": "native_low_resolution",
+    "volume_id": "20250521125136",
+    "source_volume": "20260319104112",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr/0/",
+    "level": 0,
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 8.64,
+    "matrix": [
+      [
+        1.110709618923774,
+        0.0016944221138936056,
+        0.04249579623115847,
+        -50.119403010604934
+      ],
+      [
+        -0.0024866775640837884,
+        1.1090800990480214,
+        -0.032870888278498135,
+        133.0058074289684
+      ],
+      [
+        -0.04238503186380815,
+        0.028904928672715192,
+        1.1093637955025921,
+        250.4726348647675
+      ]
+    ],
+    "normal_sign": 1,
+    "offsets_um": [
+      -69.12,
+      -60.480000000000004,
+      -51.84,
+      -43.2,
+      -34.56,
+      -25.92,
+      -17.28,
+      -8.64,
+      0.0,
+      8.64,
+      17.28,
+      25.92,
+      34.56,
+      43.2,
+      51.84,
+      60.480000000000004
+    ],
+    "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+    "limitation": null
+  },
+  "samples": 2356,
+  "missing_labeled_ct_pixels": 0,
+  "rendered_tiles": 226,
+  "orientation_resolved": true
+}
